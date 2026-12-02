@@ -170,10 +170,10 @@ public class MainActivity extends AppCompatActivity {
 
 ## OUTPUT
 
-<img width="1915" height="1078" alt="Screenshot 2026-11-25 105728" src="https://github.com/user-attachments/assets/36bea2a7-7cce-4497-ae3a-d5aa09f6e6df" />
+<img width="1277" height="867" alt="image" src="https://github.com/user-attachments/assets/9b2ff1dd-3b0c-4218-86a7-1c3870ad77e5" />
 
 
-<img width="1917" height="1078" alt="Screenshot 2026-11-25 105814" src="https://github.com/user-attachments/assets/a18a82a1-85b8-48cb-9e74-78b0c31bed22" />
+<img width="1291" height="843" alt="image" src="https://github.com/user-attachments/assets/c8cdac17-7f1a-4a08-b4f6-87efbec95258" />
 
 ## RESULT
 Thus a Simple Android Application to create and design an android application that draws basic graphical primitives on the screen using Android Studio is developed and executed successfully.
